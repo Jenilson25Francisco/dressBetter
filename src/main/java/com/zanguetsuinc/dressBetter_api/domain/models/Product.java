@@ -26,4 +26,6 @@ public class Product {
     private float note;
     @ManyToOne(cascade = CascadeType.ALL)
     private Category category;
+    @Column(name = "image_url")
+    private String imageUrl;
 }
