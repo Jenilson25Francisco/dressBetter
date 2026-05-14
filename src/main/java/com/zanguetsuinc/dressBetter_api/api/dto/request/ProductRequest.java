@@ -13,7 +13,7 @@ public class ProductRequest {
     private String description;
     private BigDecimal price;
     private float note;
-    private CategoryIdRequest id;
+    private CategoryIdRequest category;
     private String imageUrl;
 
 

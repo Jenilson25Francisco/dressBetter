@@ -23,7 +23,7 @@ public class ProductAssembler {
         return modelMapper.map(productRequest, Product.class);
     }
 
-    public List<ProductResponse> fromLIst(List<Product> products){
+    public List<ProductResponse> fromList(List<Product> products){
         return products.stream().map(this::toResponse)
                 .toList();
     }

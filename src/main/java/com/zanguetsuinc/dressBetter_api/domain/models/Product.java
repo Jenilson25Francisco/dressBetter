@@ -24,7 +24,7 @@ public class Product {
     @Enumerated(EnumType.STRING)
     private Size size;
     private float note;
-    @ManyToOne(cascade = CascadeType.ALL)
+    @ManyToOne
     private Category category;
     @Column(name = "image_url")
     private String imageUrl;

@@ -7,7 +7,7 @@ import java.util.UUID;
 
 @Getter
 @Setter
-public class CategoryIdResponse {
+public class ResumoCategory {
 
     private UUID id;
     private String name;

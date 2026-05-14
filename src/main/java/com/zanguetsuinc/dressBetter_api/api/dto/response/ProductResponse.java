@@ -16,7 +16,7 @@ public class ProductResponse {
     private BigDecimal price;
     private float note;
     private String size;
-    private CategoryIdResponse categoryid;
+    private ResumoCategory category;
     private String imageUrl;
 
 }
